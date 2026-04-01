@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>He Is Risen — Holy Week & Easter 2026 · Khode Cephas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=Cinzel:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Petal / particle canvas -->
+  <canvas id="petalCanvas" aria-hidden="true"></canvas>
+
+  <!-- ═══ NAV ═══ -->
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav-logo">
+      <span class="logo-cross">✞</span>
+      <span class="logo-text">Easter With - Khode <em>Cephas</em></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#timeline">Holy Week</a></li>
+      <li><a href="#reflection">Reflection</a></li>
+      <li><a href="#prayer">Prayer</a></li>
+      <li><a href="#countdown">Countdown</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="home">
+    <!-- Soft radial aura layers -->
+    <div class="hero-aura aura-1" aria-hidden="true"></div>
+    <div class="hero-aura aura-2" aria-hidden="true"></div>
+    <div class="hero-aura aura-3" aria-hidden="true"></div>
+
+    <!-- Large ghost typography -->
+    <div class="hero-ghost-text" aria-hidden="true">RISEN</div>
+
+    <div class="hero-content">
+      <div class="hero-pills">
+        <span class="pill">Holy Week 2026</span>
+        <span class="pill pill-rose">April 5 · Easter Sunday</span>
+      </div>
+
+      <h1 class="hero-h1">
+        <span class="h1-top">He&nbsp;Is</span>
+        <span class="h1-main"><em>Risen</em></span>
+      </h1>
+
+      <p class="hero-sub">
+        The death, burial, and glorious resurrection of Jesus Christ <br class="br-hide" />
+        the greatest story ever told.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#about" class="btn btn-solid">Explore Holy Week</a>
+        <a href="#reflection" class="btn btn-outline">Daily Verse ↓</a>
+      </div>
+    </div>
+
+    <!-- Decorative cross -->
+    <figure class="hero-cross" aria-hidden="true">
+      <div class="hcv"></div>
+      <div class="hch"></div>
+    </figure>
+
+    <!-- Scroll cue -->
+    <div class="scroll-cue" aria-hidden="true">
+      <span>scroll</span>
+      <div class="scroll-track"><div class="scroll-thumb"></div></div>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section class="section" id="about">
+    <div class="container">
+
+      <p class="eyebrow reveal">The Story of Easter</p>
+
+      <div class="about-layout">
+
+        <div class="about-text reveal">
+          <h2 class="sec-h2">What does<br /><em>Easter</em> mean?</h2>
+          <p>Easter is the Christian celebration of the resurrection of Jesus Christ the cornerstone of the faith. Without the resurrection, there is no Christianity.</p>
+          <p>Jesus willingly died on the cross for the sins of humanity, was buried, and on the third day rose again, conquering death and opening the door to eternal life.</p>
+          <blockquote class="pull-quote">
+            "I am the way, the truth, and the life."
+            <cite>— John 14:6</cite>
+          </blockquote>
+        </div>
+
+        <div class="about-cards">
+          <div class="a-card reveal" style="--d:.06s">
+            <div class="a-card-num">01</div>
+            <span class="a-card-ico">✝</span>
+            <h3>The Sacrifice</h3>
+            <p>Jesus bore the sins of all humanity on the cross — the ultimate act of love and redemption.</p>
+          </div>
+          <div class="a-card reveal" style="--d:.14s">
+            <div class="a-card-num">02</div>
+            <span class="a-card-ico">🌿</span>
+            <h3>The Victory</h3>
+            <p>The empty tomb is the proof — death could not hold Him. He rose victorious on the third day.</p>
+          </div>
+          <div class="a-card reveal" style="--d:.22s">
+            <div class="a-card-num">03</div>
+            <span class="a-card-ico">🌅</span>
+            <h3>The New Dawn</h3>
+            <p>Through Christ's resurrection every believer receives the promise of new and eternal life.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TIMELINE ═══ -->
+  <section class="section section-sage" id="timeline">
+    <div class="container">
+      <div class="sec-header reveal">
+        <p class="eyebrow">Journey to the Cross</p>
+        <h2 class="sec-h2">Holy Week <em>Timeline</em></h2>
+        <p class="sec-desc">Click any day to discover what happened during history's most sacred week.</p>
+      </div>
+
+      <div class="tl-grid">
+
+        <article class="tl-card reveal" style="--d:.04s">
+          <header class="tl-head">
+            <span class="tl-badge">Day 01</span>
+            <span class="tl-emoji">🌿</span>
+          </header>
+          <h3>Palm Sunday</h3>
+          <p class="tl-preview">Jesus enters Jerusalem in triumph.</p>
+          <div class="tl-body">
+            <p>Riding a donkey, Jesus entered Jerusalem while crowds laid palm branches and cloaks on the road, crying "Hosanna!" This fulfilled the prophecy of Zechariah 9:9.</p>
+            <span class="tl-scripture">Matthew 21:1–11 · Mark 11:1–11 · Luke 19:28–44 · John 12:12–19</span>
+          </div>
+          <button class="tl-btn" aria-expanded="false"><span>More</span> <span class="arrow">↓</span></button>
+        </article>
+
+        <article class="tl-card reveal" style="--d:.08s">
+          <header class="tl-head">
+            <span class="tl-badge">Day 02</span>
+            <span class="tl-emoji">🕊️</span>
+          </header>
+          <h3>Holy Monday</h3>
+          <p class="tl-preview">Cleansing of the Temple.</p>
+          <div class="tl-body">
+            <p>Jesus drove the money-changers from the Temple, declaring it a house of prayer. He healed the blind and the lame who came to Him there.</p>
+            <span class="tl-scripture">Matthew 21:12–17 · Mark 11:15–18 · Luke 19:45–48</span>
+          </div>
+          <button class="tl-btn" aria-expanded="false"><span>More</span> <span class="arrow">↓</span></button>
+        </article>
+
+        <article class="tl-card reveal" style="--d:.12s">
+          <header class="tl-head">
+            <span class="tl-badge">Day 03</span>
+            <span class="tl-emoji">📖</span>
+          </header>
+          <h3>Holy Tuesday</h3>
+          <p class="tl-preview">Teaching and the Olivet Discourse.</p>
+          <div class="tl-body">
+            <p>Jesus taught in the Temple and debated religious leaders. He delivered His great prophetic teachings on the end times and told the parables of the Ten Virgins and the Talents.</p>
+            <span class="tl-scripture">Matthew 21:23–25:46 · Mark 11:27–13:37 · Luke 20–21</span>
+          </div>
+          <button class="tl-btn" aria-expanded="false"><span>More</span> <span class="arrow">↓</span></button>
+        </article>
+
+        <article class="tl-card reveal" style="--d:.16s">
+          <header class="tl-head">
+            <span class="tl-badge">Day 04</span>
+            <span class="tl-emoji">🤫</span>
+          </header>
+          <h3>Holy Wednesday</h3>
+          <p class="tl-preview">Spy Wednesday — the betrayal plot.</p>
+          <div class="tl-body">
+            <p>Judas Iscariot secretly agreed with the chief priests to betray Jesus for 30 pieces of silver. The religious leaders plotted in the shadows. Jesus likely rested in Bethany.</p>
+            <span class="tl-scripture">Matthew 26:14–16 · Mark 14:10–11 · Luke 22:3–6</span>
+          </div>
+          <button class="tl-btn" aria-expanded="false"><span>More</span> <span class="arrow">↓</span></button>
+        </article>
+
+        <article class="tl-card reveal" style="--d:.20s">
+          <header class="tl-head">
+            <span class="tl-badge">Day 05</span>
+            <span class="tl-emoji">🍞</span>
+          </header>
+          <h3>Maundy Thursday</h3>
+          <p class="tl-preview">The Last Supper &amp; Gethsemane.</p>
+          <div class="tl-body">
+            <p>Jesus washed His disciples' feet, then shared the Passover meal — instituting Holy Communion. In Gethsemane He prayed in anguish before His arrest by the guards.</p>
+            <span class="tl-scripture">Matthew 26:17–56 · Luke 22:7–53 · John 13–18</span>
+          </div>
+          <button class="tl-btn" aria-expanded="false"><span>More</span> <span class="arrow">↓</span></button>
+        </article>
+
+        <article class="tl-card tl-friday reveal" style="--d:.24s">
+          <header class="tl-head">
+            <span class="tl-badge">Day 06</span>
+            <span class="tl-emoji">✝️</span>
+          </header>
+          <h3>Good Friday</h3>
+          <p class="tl-preview">The crucifixion of Jesus Christ.</p>
+          <div class="tl-body">
+            <p>Tried, mocked, beaten, and crowned with thorns, Jesus was crucified at Golgotha. Darkness covered the earth. The Temple veil tore. He was laid in a borrowed tomb.</p>
+            <span class="tl-scripture">Matthew 27 · Mark 15 · Luke 23 · John 18:28–19:42</span>
+          </div>
+          <button class="tl-btn" aria-expanded="false"><span>More</span> <span class="arrow">↓</span></button>
+        </article>
+
+        <article class="tl-card reveal" style="--d:.28s">
+          <header class="tl-head">
+            <span class="tl-badge">Day 07</span>
+            <span class="tl-emoji">🪨</span>
+          </header>
+          <h3>Holy Saturday</h3>
+          <p class="tl-preview">The silent day of waiting.</p>
+          <div class="tl-body">
+            <p>Jesus lay in the sealed, guarded tomb while His followers grieved. But in the silence, the greatest dawn in human history was approaching — one that would change everything.</p>
+            <span class="tl-scripture">Matthew 27:62–66 · Luke 23:56</span>
+          </div>
+          <button class="tl-btn" aria-expanded="false"><span>More</span> <span class="arrow">↓</span></button>
+        </article>
+
+        <article class="tl-card tl-sunday reveal" style="--d:.32s">
+          <header class="tl-head">
+            <span class="tl-badge tl-badge-gold">Day 08</span>
+            <span class="tl-emoji">☀️</span>
+          </header>
+          <h3>Easter Sunday</h3>
+          <p class="tl-preview">He is Risen! The tomb is empty.</p>
+          <div class="tl-body">
+            <p>At dawn, the women found the stone rolled away. The angel declared: "He is not here — He has risen!" Jesus appeared to Mary Magdalene, to the disciples on the road to Emmaus, and to the Eleven.</p>
+            <span class="tl-scripture">Matthew 28 · Mark 16 · Luke 24 · John 20–21</span>
+          </div>
+          <button class="tl-btn" aria-expanded="false"><span>More</span> <span class="arrow">↓</span></button>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ REFLECTION ═══ -->
+  <section class="section" id="reflection">
+    <div class="container">
+      <div class="ref-layout">
+        <div class="ref-left reveal">
+          <p class="eyebrow">Daily Word</p>
+          <h2 class="sec-h2">Daily <em>Reflection</em></h2>
+          <p class="sec-desc">Meditate on God's Word this Holy Week. Press for a fresh verse each day.</p>
+          <ul class="ref-tips">
+            <li>Begin with 5 minutes of silent prayer before reading.</li>
+            <li>Write one way the resurrection changes how you face today.</li>
+            <li>Share the Good News with someone you love this week.</li>
+          </ul>
+        </div>
+        <div class="ref-right reveal" style="--d:.1s">
+          <div class="verse-card">
+            <span class="verse-mark">&ldquo;</span>
+            <p class="verse-text" id="verseText">I am the resurrection and the life. The one who believes in me will live, even though they die.</p>
+            <cite class="verse-ref" id="verseRef">John 11:25</cite>
+            <hr class="verse-hr" />
+            <button class="btn btn-solid btn-full" id="newVerseBtn">✦ New Verse</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PRAYER ═══ -->
+  <section class="section section-sage" id="prayer">
+    <div class="container">
+      <div class="sec-header reveal">
+        <p class="eyebrow">Community</p>
+        <h2 class="sec-h2">Prayer <em>Requests</em></h2>
+        <p class="sec-desc">Share your heart. Every prayer is lifted up together.</p>
+      </div>
+
+      <div class="prayer-layout">
+        <form class="prayer-form reveal" id="prayerForm" novalidate>
+          <h3>Submit Your Prayer</h3>
+          <div class="field-group">
+            <label for="prayerName">Your Name</label>
+            <input type="text" id="prayerName" placeholder="Enter your name…" autocomplete="name" />
+          </div>
+          <div class="field-group">
+            <label for="prayerRequest">Prayer Request</label>
+            <textarea id="prayerRequest" rows="5" placeholder="Share what's on your heart…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-solid btn-full">🕊 Lift This Prayer</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+
+        <div class="prayer-wall-col reveal" style="--d:.12s">
+          <h3 class="wall-title">🕯 Prayer Wall</h3>
+          <div class="prayer-wall" id="prayerWall">
+            <div class="p-bubble">
+              <div class="pb-meta"><strong>Sarah M.</strong><time>Just now</time></div>
+              <p>Lord, bring healing to my father in hospital this Easter. May he feel Your presence.</p>
+            </div>
+            <div class="p-bubble">
+              <div class="pb-meta"><strong>Daniel K.</strong><time>2 min ago</time></div>
+              <p>Praying for peace in our family this season. Thank You for the hope of resurrection.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ COUNTDOWN ═══ -->
+  <section class="section" id="countdown">
+    <div class="container">
+      <div class="cd-wrap reveal">
+        <p class="eyebrow" style="text-align:center">He Is Coming</p>
+        <h2 class="sec-h2" style="text-align:center">Easter <em>Countdown</em></h2>
+        <p class="sec-desc" style="text-align:center">Counting every moment to Easter Sunday, April 5, 2026.</p>
+
+        <div class="cd-display">
+          <div class="cd-unit">
+            <span class="cd-num" id="cd-days">00</span>
+            <span class="cd-lbl">Days</span>
+          </div>
+          <span class="cd-colon">:</span>
+          <div class="cd-unit">
+            <span class="cd-num" id="cd-hours">00</span>
+            <span class="cd-lbl">Hours</span>
+          </div>
+          <span class="cd-colon">:</span>
+          <div class="cd-unit">
+            <span class="cd-num" id="cd-minutes">00</span>
+            <span class="cd-lbl">Minutes</span>
+          </div>
+          <span class="cd-colon">:</span>
+          <div class="cd-unit">
+            <span class="cd-num" id="cd-seconds">00</span>
+            <span class="cd-lbl">Seconds</span>
+          </div>
+        </div>
+
+        <p class="cd-note" id="countdownMessage">Until Easter Sunday — April 5, 2026</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-cross">✞</span>
+        <span class="footer-name">Khode Cephas</span>
+      </div>
+
+      <blockquote class="footer-verse">
+        "Death has been swallowed up in victory. Where, O death, is your sting?"
+        <cite>— 1 Corinthians 15:54–55</cite>
+      </blockquote>
+
+      <nav class="footer-nav">
+        <a href="#about">About</a>
+        <a href="#timeline">Holy Week</a>
+        <a href="#reflection">Reflection</a>
+        <a href="#prayer">Prayer</a>
+        <a href="#countdown">Countdown</a>
+      </nav>
+
+      <div class="footer-socials">
+        <a href="#" class="soc" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        </a>
+        <a href="#" class="soc" aria-label="Twitter">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+        </a>
+        <a href="#" class="soc" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://github.com/khodecephas" target="_blank" rel="noopener noreferrer" class="soc" aria-label="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        </a>
+        <a href="#" class="soc" aria-label="YouTube">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+        </a>
+      </div>
+
+      <p class="footer-copy">
+        &copy; <span id="footerYear"></span>
+        <a href="https://github.com/khodecephas" target="_blank" rel="noopener noreferrer">Khode Cephas</a>
+        &nbsp;·&nbsp; Holy Week &amp; Easter 2026 &nbsp;·&nbsp; Made with faith ✞
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
